@@ -1,0 +1,15 @@
+
+> campus-one-registration@0.1.0 dev
+> next dev --port 3000
+
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://172.20.10.3:3000
+✓ Ready in 862ms
+Creating turbopack project {
+  dir: 'C:\\Users\\Patric\\Desktop\\Campus-One-newuiraymond-new-ui-branch\\Campus-One-newuiraymond-new-ui-branch',
+  testMode: true
+}
+
+○ Compiling / ...
+ GET / 200 in 3.9s (next.js: 3.5s, application-code: 406ms)
